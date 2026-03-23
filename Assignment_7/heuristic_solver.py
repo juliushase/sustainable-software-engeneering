@@ -1,4 +1,5 @@
 import re, os
+import time
 
 def solve():
     instance_fn = "Instance1.txt"
@@ -96,4 +97,6 @@ def solve():
     print("Heuristic: Min Minutes forced via priority blocks.")
 
 if __name__ == "__main__":
+    start_time = time.time()
     solve()
+    print(f"Heuristic solver completed in {time.time() - start_time:.5f} seconds.")

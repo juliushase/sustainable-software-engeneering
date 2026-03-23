@@ -1,5 +1,6 @@
 import re, os, stat
 from pulp import *
+import time 
 
 def solve_nurse_rostering():
     fn = "Instance1.txt"
@@ -139,4 +140,6 @@ def solve_nurse_rostering():
     print("\nSolution saved to solution.txt")
 
 if __name__ == "__main__":
+    start_time = time.time()
     solve_nurse_rostering()
+    print(f"\nExecution Time: {time.time() - start_time:.2f} seconds")
